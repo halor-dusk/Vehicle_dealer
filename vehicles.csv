@@ -1,0 +1,7 @@
+name,price,mileage,rating,state
+Toyota Yaris,8500.0,95000,8.4,0
+Volkswagen Golf,12900.0,87000,8.2,0
+Renault Clio,7700.0,104000,7.5,0
+Ford Fiesta,6900.0,112000,7.2,1
+Peugeot 208,9200.0,76000,7.9,1
+Ferrari,300000.0,0,0,0
